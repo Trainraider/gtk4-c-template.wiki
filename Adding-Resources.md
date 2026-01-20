@@ -101,9 +101,9 @@ Image {
 
 Written like this, Picture will prefer to display the image at its natural size, shrinking it to fit only if absolutely necessary.
 
-Image on the other hand is more oriented towards things like icons, or places you need little images integrated into your UI.
-Without the pixel-size option, it'd be very tiny, but with pixel-size enlarging it, it sort of becomes arbitarily bigger, not
-really its natural size.
+Image on the other hand is more oriented towards things like icons, or places where you need little images integrated into your UI.
+Without the pixel-size option, it'd be very tiny, but with pixel-size enlarging it, it sort of becomes arbitrarily bigger, not
+really its natural size unless pick the exactly correct pixel-size.
 
 ### From C
 

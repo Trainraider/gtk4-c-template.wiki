@@ -46,7 +46,7 @@ $(BLD)/new.o : $(SRC)/new.c $(SRC)/new.h
 $(BLD)/new.o : $(SRC)/new.c $(SRC)/new.h | mkdirs
 ```
 
-If main.c or other .c files would include new.h, you should also update their rules to list new.h as a prerequesite for their corresponding object files.
+If main.c or other .c files would include new.h, you should also update their rules to list new.h as a prerequisite for their corresponding object files.
 
 ## Adding a Blueprint (.blp) file
 
@@ -72,7 +72,7 @@ https://docs.gtk.org/gobject/tutorial.html
 
 That last link, the GObject tutorial, is the least specific to this but also probably the most correct and authoritative on GObject inheritance
 best practices and conventions. Unfortunately I've found other resources about using templates to not exactly follow best practices described
-there and to be a bit incomplete, so my information here will differ slightly. The main discrepency is that it is generally recommended to create
+there and to be a bit incomplete, so my information here will differ slightly. The main discrepancy is that it is generally recommended to create
 "final" types (can't be subclassed) vs "derivable" types (can be subclassed). It is almost certainly the case that when you create a template in
 Blueprint you don't mean to be making an abstract base class widget, but rather a widget to directly instantiate and use, so it should be a
 "final" type. Other guides demonstrate using a "derivable" type however.
