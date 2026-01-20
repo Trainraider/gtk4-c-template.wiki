@@ -73,6 +73,9 @@ You can clean up project files with:
 
 
 ## Configuration
+
+You may consider switching to the `minimal` git branch to start from a blank window with no extra code.
+
 ### App Info
 The project can be configured in `config.mk` to set the project's version, name etc. These are then made available to the program as macros, so you never need these things listed in multiple places. You'll need to 
 

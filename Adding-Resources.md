@@ -9,6 +9,7 @@
 
 
 Let's say you need to add an image (e.g. `image.jpg`) to your GTK4 project, but you don't want to learn `gresource` from scratch. It's easy.
+Check out the `add-an-image` git branch to follow along.
 
 ## Put the file in the data directory
 
@@ -42,6 +43,9 @@ Add a new `<file>` entry:
 	</gresource>
 </gresources>
 ```
+
+NOTE: .blp files get compiled into .ui files before getting bundled into the executable,
+so you must use the .ui file extension in the manifest, not the .blp extension.
 
 Optional: compress the file inside the binary:
 
