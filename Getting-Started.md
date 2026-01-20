@@ -93,8 +93,11 @@ The following macros are available to the C source files:
     COPYRIGHT   //A copyright message e.g. "Copyright (c) 2026"
 
 #### Update GResource paths
-Since APP_PREFIX is used to fetch embedded resource files via GResource, you'll need to update your GResource paths in window_main.blp. If you stick to
-linking resources to widgets in your C source, you can use APP_PREFIX there and these will automatically stay updated.
+This template generates `APP_PREFIX` from `APP_ID` in `config.mk`, and uses it when loading resources at runtime.
+
+The build system also substitutes `__PREFIX__` inside `source/data/data.gresource.xml.pre` when generating the final `data.gresource.xml`, so you typically do not need to edit the resource manifest prefix manually.
+
+However, if you hard-code resource paths/URIs inside Blueprint (e.g. `resource:///...` or `/com/...`) you will need to update those strings after changing `APP_ID`.
 
 #### Icon
 Next, you'll want to replace `source/data/icon.svg` with your own icon for your app.

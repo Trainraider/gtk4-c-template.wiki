@@ -18,8 +18,8 @@ If you add a new source file, you'll have to let the Make build system know abou
 ## Adding .c files
 
 ### Adding a .c file with no prerequisite headers
-There is an generic target for building any .c files that don't rely on project headers, so they are simpler to add.
-* In `config.mk` find this line: 
+There is a generic target for building any .c files that don't rely on project headers, so they are simpler to add.
+* In `makefile` find this line: 
 ```
 OBJ = $(BLD)/main.o $(BLD)/version.o $(BLD)/data.o
 ```

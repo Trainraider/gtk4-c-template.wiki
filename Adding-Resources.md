@@ -24,7 +24,7 @@ This template compiles resources from `source/data/` via `glib-compile-resources
 It should look something like this:
 
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>lppl
+<?xml version="1.0" encoding="UTF-8"?>
 <gresources>
 	<gresource prefix="__PREFIX__">
 		<file>window_main.ui</file>
