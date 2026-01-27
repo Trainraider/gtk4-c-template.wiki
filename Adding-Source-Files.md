@@ -88,6 +88,19 @@ In `source`:
 * settings_page.c
 * settings_page.h
 
+In `source/data/data.gresource.xml.pre`:
+update the file list to embed `settings_page.ui`, not `.blp`. It gets compiled to `.ui`
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="__PREFIX__">
+    <file>window_main.ui</file>
+    <file>settings_page.ui</file>
+  </gresource>
+</gresources>
+```
+
 I'll be using some widgets from libadwaita-1 in my settings page, so it has to be added to the dependencies section in `config.mk`:
 
 ```mk
